@@ -82,10 +82,10 @@ pll pll
 	.refclk(CLK_50M),
 	.rst(0),
 	.outclk_0(clk_sys),
-	.outclk_1(CLK_VIDEO),
 	.locked(locked)
 );
 
+assign CLK_VIDEO = clk_sys;
 
 /////////////////////   SDRAM   ///////////////////
 //
